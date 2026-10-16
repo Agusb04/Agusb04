@@ -9,10 +9,9 @@ I'm interested in software engineering, backend development, systems programming
 
 🐙 **GitHub:** [@Agusb04](https://github.com/Agusb04)
 
+## 🚀 Featured Projects
 
-## Featured Projects
-
-Check out my **Portfolio:** [agusb04.github.io/Portafolio-Agustin-Beltrame](https://agusb04.github.io/Portafolio-Agustin-Beltrame/) to explore my projects, technologies, and work.
+Explore my [**portfolio**](https://agusb04.github.io/Portafolio-Agustin-Beltrame/) to discover my projects, technical skills, and experience.
 
 ## 🛠️ Tech Stack
 
@@ -39,6 +38,6 @@ Check out my **Portfolio:** [agusb04.github.io/Portafolio-Agustin-Beltrame](http
 
 - 🎓 Studying Computer Engineering at FIUBA.
 - 💻 Improving my skills in algorithms, systems programming, and software design.
-- agentic AI using Spec driven development
+- 🤖 Exploring agentic AI workflows and Spec-Driven Development.
 - 🚀 Building software projects to strengthen my engineering fundamentals.
 

@@ -1,8 +1,18 @@
-# Hi, I'm Agustín Beltrame 👋
 
-Computer Engineering student at **UBA (FIUBA)** with strong foundations in computer science—from low-level systems, data structures, and algorithm complexity to full-stack architecture and **agentic AI workflows**.
+# Hi, I'm Agustin Beltrame 👋
 
----
+Computer Engineering student at the University of Buenos Aires (FIUBA), Argentina.
+
+I'm interested in software engineering, backend development, systems programming, and software architecture using agentin AI to develop. I enjoy solving problems and building maintainable, scalable software.
+
+💼 **LinkedIn:** [Agustin Beltrame](https://www.linkedin.com/)
+
+🐙 **GitHub:** [@Agusb04](https://github.com/Agusb04)
+
+
+## Featured Projects
+
+Check out my **Portfolio:** [agusb04.github.io/Portafolio-Agustin-Beltrame](https://agusb04.github.io/Portafolio-Agustin-Beltrame/) to explore my projects, technologies, and work.
 
 ## 🛠️ Tech Stack
 
@@ -25,73 +35,10 @@ Computer Engineering student at **UBA (FIUBA)** with strong foundations in compu
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
----
+## Currently
 
-## 🚀 Featured Projects
-
-| Project | Key Technologies | Core Concepts |
-| :--- | :--- | :--- |
-| **[FlyCombi](https://github.com/Agusb04/FlyCombi)** | `Python` | Graph Theory, Route Optimization, KML Export |
-| **[Algueiza Flight System](https://github.com/Agusb04/Algueiza-Flight-System)** | `Go` | Custom Data Structures (BST, Heap, HashMap), Time Complexity |
-| **[Base64 Encoder / Decoder](https://github.com/Agusb04/base64-encoder-decoder)** | `x86-64 Assembly (NASM)`, `C` | Low-level Memory Management, Binary I/O |
-| **[PSA Marketing & Sales](https://github.com/Agusb04/PSA-backend)** | `Spring Boot`, `React`, `PostgreSQL`, `Docker` | Microservices Architecture, Agile/BDD, Cross-team Integration |
-| **[Yet Another Battle City](https://github.com/Agusb04/Yet-Another-Battle-City)** | `Java`, `JavaFX` | OOP, MVC Architecture, Local Game AI, Testing |
-| **[Pedilo-Despues](https://github.com/Agusb04/Pedilo-Despues)** | `Flask`, `Kivy`, `MySQL` | Full-stack Order System, REST APIs, Mobile Integration |
-
----
-
-### 🔍 Project Highlights
-
-<details>
-<summary><b>✈️ FlyCombi — Airline Route Analysis System</b></summary>
-
-- Analyzes airline routes using advanced graph algorithms to find optimal city-to-city paths.
-- Evaluates airport centrality and importance within complex networks.
-- Supports constraint-based itinerary planning and dynamic exporting to **KML format**.
-</details>
-
-<details>
-<summary><b>🛫 Algueiza Flight System — High-Performance Flight Manager</b></summary>
-
-- Built from scratch in **Go** using custom memory-efficient data structures (**BST**, **Min/Max Heaps**, **HashMaps**).
-- Implements real-time filtering, priority queues, and range queries 
-</details>
-
-<details>
-<summary><b>🔐 Base64 Encoder / Decoder — x86-64 Assembly & C Interface</b></summary>
-
-- Low-level implementation built for *Organización del Computador*.
-- Reads binary data directly, handles padding rules, and provides a clean C API interface for encoding/decoding.
-</details>
-
-<details>
-<summary><b>💼 PSA System — Enterprise Microservices Architecture</b></summary>
-
-- Group project covering full SDLC, requirements engineering, C4 architectural diagrams, and ER modeling.
-- **[Backend (Squad 1)](https://github.com/Agusb04/PSA-backend):** Spring Boot REST API for campaign tracking and lead management.
-- **[Frontend (Tribe B)](https://github.com/Agusb04/PSA-Frontend):** React + TypeScript application integrating backends from multiple squads to calculate ROI and conversion pipelines.
-- **Testing:** Automated BDD specs using **Gherkin**.
-</details>
-
-<details>
-<summary><b>🕹️ Yet Another Battle City — Desktop Game Engine</b></summary>
-
-- Full recreation of Battle City using clean **design principles**.
-- Features singleplayer and local co-op, enemy behavior scripts, collision detection, and unit tests.
-</details>
-
-<details>
-<summary><b>📦 Pedilo-Despues — Multi-Platform Order System</b></summary>
-
-- Integrated order tracking ecosystem across web and mobile.
-- Features real-time status updates, REST API endpoints, unique tracking IDs, and QR code promotional features.
-</details>
-
----
-
-## 📬 Connect with Me
-
-- **Email:** [fbeltrame@fi.uba.ar](mailto:fbeltrame@fi.uba.ar)
-
-
+- 🎓 Studying Computer Engineering at FIUBA.
+- 💻 Improving my skills in algorithms, systems programming, and software design.
+- agentic AI using Spec driven development
+- 🚀 Building software projects to strengthen my engineering fundamentals.
 

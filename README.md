@@ -5,7 +5,7 @@ Computer Engineering student at the University of Buenos Aires (FIUBA), Argentin
 
 I'm interested in software engineering, backend development, systems programming, and software architecture using agentin AI to develop. I enjoy solving problems and building maintainable, scalable software.
 
-💼 **LinkedIn:** [Agustin Beltrame](https://www.linkedin.com/)
+💼 **LinkedIn:** [Agustin Beltrame](https://www.linkedin.com/in/agustin-beltrame-3009063a3?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 
 🐙 **GitHub:** [@Agusb04](https://github.com/Agusb04)
 

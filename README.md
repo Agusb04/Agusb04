@@ -6,7 +6,7 @@
   <a href="https://agusb04.github.io/Portafolio-Agustin-Beltrame/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/agustin-beltrame-3009063a3">
+  <a href="https://www.linkedin.com/in/agustín-beltrame-3009063a3">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>

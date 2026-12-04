@@ -1,9 +1,6 @@
-
-# Hi, I'm Agustin Beltrame 👋
-
-Computer Engineering student at the University of Buenos Aires (FIUBA), Argentina.
-
-I'm interested in software engineering, backend development, systems programming, and software architecture using agentin AI to develop. I enjoy solving problems and building maintainable, scalable software.
+<div align="center">
+  <img src="assets/terminal.svg" alt="Terminal animada" width="100%"/>
+</div>
 
 💼 **LinkedIn:** [Agustin Beltrame](https://www.linkedin.com/in/agustin-beltrame-3009063a3?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 

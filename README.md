@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/terminal.svg" alt="Terminal animada" width="100%"/>
+  <img src="terminal.svg" alt="Terminal animada" width="100%"/>
 </div>
 
 💼 **LinkedIn:** [Agustin Beltrame](https://www.linkedin.com/in/agustin-beltrame-3009063a3?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
